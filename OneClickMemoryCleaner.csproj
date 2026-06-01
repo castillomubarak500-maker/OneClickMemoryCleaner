@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>OneClickMemoryCleaner</AssemblyName>
+    <RootNamespace>OneClickMemoryCleaner</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Description>A lightweight Windows one-click memory working-set trimmer.</Description>
+    <Authors>OneClickMemoryCleaner contributors</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,16 @@
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.log
+*.tmp
+*.zip
+*.7z
+*.rar
+*.exe
+*.pdb
+*.nupkg
+.vs/
+.idea/
+.vscode/
